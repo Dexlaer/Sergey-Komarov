@@ -59,7 +59,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .featured-works h2 { font-size: 1rem; line-height: 1.2; }
 .featured-works ul { margin: 8px 0 0; padding: 0; list-style: none; }
 .featured-works li + li { margin-top: 6px; }
-.featured-works a { color: #484848; font-size: .875rem; line-height: 1.3; }
+.featured-works a { display: block; color: #484848; font-size: .875rem; line-height: 1.3; }
 .featured-works a:hover { color: var(--accent); }
 
 
