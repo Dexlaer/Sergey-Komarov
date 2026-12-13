@@ -83,11 +83,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .section h2, .birthday-note h2 { font-size: clamp(1.35rem, 2.5vw, 1.875rem); line-height: 1.16; letter-spacing: -.025em; }
 .section h2 { margin-bottom: 17px; }
 
-.works-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 180px)); gap: clamp(9px, 2vw, 20px); }
+.works-grid { display: grid; width: min(100%, 664px); grid-template-columns: minmax(0, 8fr) repeat(2, minmax(0, 3fr)); gap: clamp(9px, 2vw, 20px); }
 .work-link { display: block; height: 100%; }
 .work-cover { position: relative; overflow: hidden; aspect-ratio: 2 / 3; border-radius: 4px; background: var(--surface); }
 .work-cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.cover-nature img { object-position: 54% center; }
+.cover-nature { aspect-ratio: 16 / 9; background: #101013; }
+.cover-nature img { object-fit: contain; }
 .cover-reels img { object-position: 44% center; }
 .cover-anniversary { background: #eae7e0; }
 .cover-anniversary img { object-fit: contain; }
@@ -180,7 +181,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .tab-links { justify-content: space-between; gap: 6px; }
   .tab-links a { min-height: 47px; font-size: .875rem; }
   .sections { padding-top: 24px; }
-  .works-grid { gap: 8px; }
+  .works-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 8px; }
+  .work-feature { grid-column: 1 / -1; }
   .work-info h3 { font-size: .875rem; overflow-wrap: anywhere; }
   .work-info p { font-size: .8125rem; }
   .status { left: 5px; top: 5px; padding: 2px 4px; font-size: .75rem; }
