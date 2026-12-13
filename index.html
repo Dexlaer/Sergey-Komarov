@@ -8,8 +8,8 @@
   <meta name="description" content="Поздравительный кинопрофиль Сергея Комарова от его съёмочной команды.">
   <title>Сергей Комаров | Кинодосье</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="./assets/site.css">
-  <script defer src="./assets/site.js"></script>
+  <link rel="stylesheet" href="./assets/site.css?v=teaser">
+  <script defer src="./assets/site.js?v=teaser"></script>
 </head>
 <body>
   <a class="skip-link" href="#overview">К содержанию</a>
@@ -130,6 +130,13 @@
           <details id="film-nature">
             <summary>Игра — в нашей природе</summary>
             <p>Документальный фильм о том, как менялась игорная индустрия России. Съёмочная группа из трёх человек работала в Сочи, на Алтае, в Приморье и в Калининградской области.</p>
+            <figure class="work-teaser">
+              <figcaption>Тизер</figcaption>
+              <video controls playsinline preload="none" poster="./assets/igra-teaser-poster.jpg" aria-label="Тизер фильма «Игра — в нашей природе»">
+                <source src="./assets/igra-teaser-press.mp4" type="video/mp4">
+                <a href="./assets/igra-teaser-press.mp4">Открыть тизер MP4</a>
+              </video>
+            </figure>
             <div class="work-actions">
               <a class="button button-primary" href="https://www.aeso.su/news/igra-v-nashey-prirode-onlayn-premera-i-fotografii" target="_blank" rel="noopener noreferrer">Смотреть фильм</a>
               <a class="button button-outline" href="#behind-the-scenes" data-scene-link>Фото со съёмок</a>
@@ -141,8 +148,7 @@
         <dialog class="work-dialog" aria-labelledby="work-dialog-title" data-work-dialog>
           <form method="dialog"><button class="dialog-close" aria-label="Закрыть" autofocus>×</button></form>
           <h3 id="work-dialog-title"></h3>
-          <p data-work-description></p>
-          <div data-work-actions></div>
+          <div data-work-content></div>
         </dialog>
       </section>
 

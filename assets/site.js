@@ -35,17 +35,15 @@ const dialog = document.querySelector("[data-work-dialog]");
 
 if (typeof dialog.showModal === "function") {
   const dialogTitle = dialog.querySelector("h3");
-  const dialogDescription = dialog.querySelector("[data-work-description]");
-  const dialogActions = dialog.querySelector("[data-work-actions]");
+  const dialogContent = dialog.querySelector("[data-work-content]");
   const workNotes = document.querySelector(".work-notes");
   workNotes.hidden = true;
 
   function openWork(note) {
     dialogTitle.textContent = note.querySelector("summary").textContent;
-    dialogDescription.textContent = note.querySelector("p").textContent;
-    const actions = note.querySelector(".work-actions");
-    dialogActions.replaceChildren();
-    if (actions) dialogActions.append(actions.cloneNode(true));
+    dialogContent.querySelector("video")?.pause();
+    const content = [...note.children].filter((element) => element.tagName !== "SUMMARY");
+    dialogContent.replaceChildren(...content.map((element) => element.cloneNode(true)));
     if (!dialog.open) dialog.showModal();
   }
 
@@ -59,7 +57,11 @@ if (typeof dialog.showModal === "function") {
     });
   }
 
-  dialogActions.addEventListener("click", (event) => {
+  dialog.addEventListener("close", () => {
+    if (!dialog.open) dialogContent.querySelector("video")?.pause();
+  });
+
+  dialogContent.addEventListener("click", (event) => {
     if (event.target.closest("[data-scene-link]")) dialog.close();
   });
 
