@@ -26,9 +26,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 .masthead { color: #fff; background: #202020; }
 .masthead-inner { min-height: 58px; display: flex; align-items: center; gap: 20px; }
-.brand { display: inline-flex; gap: 8px; align-items: center; font-size: 1.125rem; font-weight: 800; white-space: nowrap; letter-spacing: -.025em; }
-.brand-mark { width: 18px; height: 15px; position: relative; border: 2px solid currentColor; border-radius: 2px; }
-.brand-mark::after { content: ""; position: absolute; width: 5px; height: 5px; bottom: 2px; right: 2px; background: #f27b48; }
+.brand { display: inline-flex; align-items: center; flex-shrink: 0; mix-blend-mode: lighten; }
+.brand img { display: block; width: clamp(132px, 16vw, 174px); height: auto; }
 .edition { margin-left: auto; color: #d3d3d3; font-size: .875rem; white-space: nowrap; }
 .print-button { min-height: 34px; padding: 0 11px; border: 1px solid #676767; border-radius: 5px; color: #f5f5f5; background: none; cursor: pointer; white-space: nowrap; font-size: .875rem; }
 .print-button:hover { background: #383838; }
@@ -146,7 +145,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .birthday-note > p { margin-top: 8px; color: #383838; max-width: 62ch; }
 .footer { border-top: 1px solid var(--line); }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; min-height: 70px; padding-block: 13px; }
-.footer .brand { font-size: .9375rem; }
 .footer p, .back-top { color: var(--muted); font-size: .875rem; }
 .back-top { margin-left: auto; }
 .back-top:hover { color: var(--accent); }
@@ -161,7 +159,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 @media (max-width: 560px) {
   .masthead-inner { min-height: 51px; gap: 10px; }
-  .brand { font-size: 1rem; }
   .print-button { min-height: 31px; padding-inline: 8px; }
   .profile { position: relative; grid-template-columns: minmax(0, 1fr); gap: 18px; padding-block: 22px 24px; }
   .profile-media { grid-row: auto; display: grid; justify-items: center; gap: 11px; }
