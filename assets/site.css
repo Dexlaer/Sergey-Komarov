@@ -89,10 +89,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .work-cover img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .cover-nature img { object-position: 54% center; }
 .cover-reels img { object-position: 44% center; }
-.cover-anniversary { display: grid; align-items: end; padding: 13px; color: #32302c; background: #eae7e0; }
+.cover-anniversary { background: #eae7e0; }
+.cover-anniversary img { object-fit: contain; }
 .status { position: absolute; top: 9px; left: 9px; padding: 3px 6px; border-radius: 3px; background: #fff; color: #49443a; font-size: .8125rem; font-weight: 700; }
-.anniversary-type { font-size: clamp(2.4rem, 8vw, 5.25rem); font-weight: 800; letter-spacing: -.09em; line-height: .8; }
-.anniversary-type > span { display: block; font-size: .33em; line-height: 1.05; letter-spacing: -.04em; margin: 3px 0 1px 3px; }
 .work-info { padding-top: 8px; }
 .work-info h3, .award h3, .fact-grid h3 { font-size: 1rem; line-height: 1.25; }
 .work-info p { margin-top: 4px; color: var(--muted); font-size: .875rem; line-height: 1.3; }
@@ -181,7 +180,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .works-grid { gap: 8px; }
   .work-info h3 { font-size: .875rem; overflow-wrap: anywhere; }
   .work-info p { font-size: .8125rem; }
-  .cover-anniversary { padding: 9px; }
   .status { left: 5px; top: 5px; padding: 2px 4px; font-size: .75rem; }
   .award-grid { grid-template-columns: 1fr; gap: 7px; }
   .award { min-height: 73px; padding: 11px 13px; }
